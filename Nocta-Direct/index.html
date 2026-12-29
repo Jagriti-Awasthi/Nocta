@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Nocta • Discover</title>
+    <link rel="stylesheet" href="./src/style.css" />
+    <script defer src="./src/catalog.js"></script>
+    <script defer src="./src/icons.js"></script>
+    <script defer src="./src/auth.js"></script>
+    <script defer src="./src/main.js"></script>
+  </head>
+  <body>
+    <header>
+      <a href="#discover" class="brand"
+        ><svg width="35" height="36" viewBox="0 0 36 36">
+          <path
+            d="M3 30V7Q3 1 9 4L31 16Q35 18 31 21L9 33Q3 36 3 30"
+            fill="#9763ff"
+          />
+          <path d="M10 26V11L23 18Z" fill="white" /></svg
+        >Nocta</a
+      >
+      <nav>
+        <a href="#discover">Discover</a><a href="#movies">Movies</a
+        ><a href="#series">Series</a><a href="#anime">Anime</a>
+      </nav>
+      <a href="#watchlist" id="saved" aria-label="Watchlist"></a
+      ><button id="login">Log in</button>
+    </header>
+    <main>
+      <section id="hero"></section>
+      <section id="catalog">
+        <div class="bar">
+          <h2></h2>
+          <label id="searchBox"
+            ><input
+              type="search"
+              placeholder="Search titles..."
+              aria-label="Search titles" /></label
+          ><label id="genres"
+            ><select id="genre" aria-label="Genre">
+              <option value="">All genres</option>
+            </select></label
+          ><label id="sorting"
+            ><select id="sort" aria-label="Sort by rating">
+              <option value="">Sort by</option>
+              <option value="high">Rating ↓</option>
+              <option value="low">Rating ↑</option>
+            </select></label
+          >
+        </div>
+        <div id="grid"></div>
+        <div id="pages" aria-label="Pagination"></div>
+      </section>
+    </main>
+    <section id="error" hidden>
+      <h1>404</h1>
+      <h2>This page is off the air.</h2>
+      <a href="#discover">Back to Discover</a>
+    </section>
+    <dialog aria-labelledby="heading"></dialog>
+    <div id="notice" role="status"></div>
+  </body>
+</html>
